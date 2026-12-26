@@ -1,0 +1,3232 @@
+{
+  "method": "counterfactual serial warm-service trace replay, NOT live router timing",
+  "safety": "no gold in route; no claim of quality on unseen domains; no inferred switching time",
+  "source_sha256": {
+    "math_manifest": "9668f603db495caec01aaf21528b93f027e0e3c5ddfe13ae7a666b4300c0f211",
+    "math_small": "4cec5200af90576b9a6168cbfe8b42528244ad807b11197932b2d1a9e1f42217",
+    "math_mid": "5c346565b858e8109299d245f8edb3e93918f9dcc6abc865935758ec1e667945",
+    "math_large": "9c8fdcabe845fa8cac0e428527eb0638564aa538225ebcfd90a1a45f2641a98e",
+    "code_manifest": "b4756887498b84c22cf952f5ee075d6ad641ee694dc36ca8eaa2ab7f566ea9df",
+    "code_small": "b2f92e25889687b6d5c03365835d9ecd2726a0e130d421ce8b7d6a4baac1b413",
+    "code_mid": "1daa85dd3a467a6f8246ad93f4a8321e5ddde3b8131624fbabe648736266d45b"
+  },
+  "train_ids": [
+    "C:T45-15",
+    "C:T45-27",
+    "C:T45-45",
+    "C:T45-37",
+    "C:T45-21",
+    "C:T45-40",
+    "C:T45-42",
+    "C:T45-23",
+    "C:T45-04",
+    "C:T45-38",
+    "C:T45-17",
+    "C:T45-16",
+    "C:T45-41",
+    "C:T45-14",
+    "C:T45-22",
+    "C:T45-01",
+    "C:T45-13",
+    "C:T45-46",
+    "C:T45-48",
+    "C:T45-28",
+    "C:T45-34",
+    "C:T45-26",
+    "C:T45-05",
+    "C:T45-43",
+    "C:T45-33",
+    "C:T45-24",
+    "C:T45-08",
+    "C:T45-03",
+    "M:gsm8k-test-1301",
+    "M:gsm8k-test-0007",
+    "M:gsm8k-test-0882",
+    "M:gsm8k-test-1111",
+    "M:gsm8k-test-1238",
+    "M:gsm8k-test-0076",
+    "M:gsm8k-test-0946",
+    "M:gsm8k-test-0393",
+    "M:gsm8k-test-0130",
+    "M:gsm8k-test-0990",
+    "M:gsm8k-test-0279",
+    "M:gsm8k-test-0040",
+    "M:gsm8k-test-0620",
+    "M:gsm8k-test-0874",
+    "M:gsm8k-test-1068",
+    "M:gsm8k-test-0605",
+    "M:gsm8k-test-0311",
+    "M:gsm8k-test-0285",
+    "M:gsm8k-test-0111",
+    "M:gsm8k-test-1046",
+    "M:gsm8k-test-0599",
+    "M:gsm8k-test-1003",
+    "M:gsm8k-test-1011",
+    "M:gsm8k-test-0722",
+    "M:gsm8k-test-0496",
+    "M:gsm8k-test-1173",
+    "M:gsm8k-test-0228",
+    "M:gsm8k-test-0559",
+    "M:gsm8k-test-0406",
+    "M:gsm8k-test-0897",
+    "M:gsm8k-test-0625",
+    "M:gsm8k-test-0558",
+    "M:gsm8k-test-0325",
+    "M:gsm8k-test-1137",
+    "M:gsm8k-test-0039",
+    "M:gsm8k-test-0590",
+    "M:gsm8k-test-0821",
+    "M:gsm8k-test-0657",
+    "M:gsm8k-test-0369",
+    "M:gsm8k-test-1314",
+    "M:gsm8k-test-0576",
+    "M:gsm8k-test-1007",
+    "M:gsm8k-test-1308",
+    "M:gsm8k-test-0939",
+    "M:gsm8k-test-0688",
+    "M:gsm8k-test-0517",
+    "M:gsm8k-test-0525",
+    "M:gsm8k-test-0554",
+    "M:gsm8k-test-0330",
+    "M:gsm8k-test-0973",
+    "M:gsm8k-test-0836",
+    "M:gsm8k-test-0849",
+    "M:gsm8k-test-0663",
+    "M:gsm8k-test-0047",
+    "M:gsm8k-test-0542",
+    "M:gsm8k-test-1032",
+    "M:gsm8k-test-0499",
+    "M:gsm8k-test-1187",
+    "M:gsm8k-test-0208",
+    "M:gsm8k-test-0123"
+  ],
+  "test_ids": [
+    "C:T45-32",
+    "C:T45-19",
+    "C:T45-07",
+    "C:T45-39",
+    "C:T45-36",
+    "C:T45-18",
+    "C:T45-29",
+    "C:T45-02",
+    "C:T45-12",
+    "C:T45-09",
+    "C:T45-35",
+    "C:T45-47",
+    "C:T45-20",
+    "C:T45-31",
+    "C:T45-44",
+    "C:T45-06",
+    "C:T45-25",
+    "C:T45-11",
+    "C:T45-30",
+    "C:T45-10",
+    "M:gsm8k-test-0453",
+    "M:gsm8k-test-0274",
+    "M:gsm8k-test-0441",
+    "M:gsm8k-test-0792",
+    "M:gsm8k-test-1234",
+    "M:gsm8k-test-0843",
+    "M:gsm8k-test-0996",
+    "M:gsm8k-test-0284",
+    "M:gsm8k-test-1243",
+    "M:gsm8k-test-0367",
+    "M:gsm8k-test-0402",
+    "M:gsm8k-test-0701",
+    "M:gsm8k-test-0434",
+    "M:gsm8k-test-0032",
+    "M:gsm8k-test-1184",
+    "M:gsm8k-test-0421",
+    "M:gsm8k-test-0977",
+    "M:gsm8k-test-0058",
+    "M:gsm8k-test-0859",
+    "M:gsm8k-test-1309",
+    "M:gsm8k-test-0422",
+    "M:gsm8k-test-0491",
+    "M:gsm8k-test-0992",
+    "M:gsm8k-test-0764",
+    "M:gsm8k-test-0132",
+    "M:gsm8k-test-0970",
+    "M:gsm8k-test-0522",
+    "M:gsm8k-test-0413",
+    "M:gsm8k-test-1189",
+    "M:gsm8k-test-0397",
+    "M:gsm8k-test-0416",
+    "M:gsm8k-test-1015",
+    "M:gsm8k-test-0354",
+    "M:gsm8k-test-0674",
+    "M:gsm8k-test-0645",
+    "M:gsm8k-test-0890",
+    "M:gsm8k-test-0147",
+    "M:gsm8k-test-0500",
+    "M:gsm8k-test-0799",
+    "M:gsm8k-test-1275"
+  ],
+  "policy": {
+    "math": {
+      "kind": "threshold",
+      "feature": "numbers",
+      "threshold": 4,
+      "short": "mid",
+      "long": "large",
+      "fallback": false
+    },
+    "code": {
+      "kind": "fixed",
+      "index": 1,
+      "fallback": false
+    }
+  },
+  "fit_audit": {
+    "math": {
+      "candidates": 54,
+      "best_train_correct": 58,
+      "train_floor": 56,
+      "chosen_train": {
+        "n": 60,
+        "correct": 57,
+        "accuracy": 0.95,
+        "warm_service_s": 186.9418080999967,
+        "mean_warm_s": 3.1156968016666116,
+        "calls": 60,
+        "uses": {
+          "mid": 49,
+          "large": 11
+        },
+        "switches": 22,
+        "switch_penalty_sensitivity": {
+          "0": 186.9418080999967,
+          "1": 208.9418080999967,
+          "3": 252.9418080999967,
+          "10": 406.9418080999967
+        }
+      }
+    },
+    "code": {
+      "candidates": 20,
+      "best_train_correct": 28,
+      "train_floor": 26,
+      "chosen_train": {
+        "n": 28,
+        "correct": 28,
+        "accuracy": 1.0,
+        "warm_service_s": 129.43284090001907,
+        "mean_warm_s": 4.622601460714967,
+        "calls": 28,
+        "uses": {
+          "mid": 28
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 129.43284090001907,
+          "1": 129.43284090001907,
+          "3": 129.43284090001907,
+          "10": 129.43284090001907
+        }
+      }
+    }
+  },
+  "test": {
+    "always_small": {
+      "n": 60,
+      "correct": 33,
+      "accuracy": 0.55,
+      "warm_service_s": 50.97442260001117,
+      "mean_warm_s": 0.8495737100001861,
+      "calls": 60,
+      "uses": {
+        "small": 60
+      },
+      "switches": 0,
+      "switch_penalty_sensitivity": {
+        "0": 50.97442260001117,
+        "1": 50.97442260001117,
+        "3": 50.97442260001117,
+        "10": 50.97442260001117
+      },
+      "rows": [
+        {
+          "id": "M:gsm8k-test-0413",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.7611594999998488
+        },
+        {
+          "id": "M:gsm8k-test-0792",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.0353307999994286
+        },
+        {
+          "id": "M:gsm8k-test-0354",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.340045500000997
+        },
+        {
+          "id": "M:gsm8k-test-1243",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.3067656000002899
+        },
+        {
+          "id": "C:T45-29",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.08681279999836988
+        },
+        {
+          "id": "M:gsm8k-test-0367",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.213315999999395
+        },
+        {
+          "id": "C:T45-12",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.09810440000001108
+        },
+        {
+          "id": "C:T45-11",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.08762449999994715
+        },
+        {
+          "id": "C:T45-36",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.17684970000118483
+        },
+        {
+          "id": "M:gsm8k-test-0799",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.907265700001517
+        },
+        {
+          "id": "C:T45-10",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.058262100001229555
+        },
+        {
+          "id": "C:T45-20",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.2034868999999162
+        },
+        {
+          "id": "M:gsm8k-test-0032",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.1270961000009265
+        },
+        {
+          "id": "M:gsm8k-test-0996",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.5875171999996383
+        },
+        {
+          "id": "M:gsm8k-test-1189",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8453513999993447
+        },
+        {
+          "id": "M:gsm8k-test-0859",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0031471999991481
+        },
+        {
+          "id": "C:T45-07",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.23820750000049884
+        },
+        {
+          "id": "M:gsm8k-test-0977",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.7547084000016184
+        },
+        {
+          "id": "M:gsm8k-test-0843",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.5542101999999431
+        },
+        {
+          "id": "M:gsm8k-test-0764",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0391280000003462
+        },
+        {
+          "id": "M:gsm8k-test-0421",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.69523560000016
+        },
+        {
+          "id": "M:gsm8k-test-0453",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.511756300000343
+        },
+        {
+          "id": "M:gsm8k-test-1015",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.3600275000007969
+        },
+        {
+          "id": "C:T45-18",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.13384490000134974
+        },
+        {
+          "id": "C:T45-44",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.10977420000017446
+        },
+        {
+          "id": "M:gsm8k-test-0491",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8779131999999663
+        },
+        {
+          "id": "C:T45-39",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.08346390000042447
+        },
+        {
+          "id": "M:gsm8k-test-0701",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.681995700000698
+        },
+        {
+          "id": "M:gsm8k-test-0522",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.2557842000005621
+        },
+        {
+          "id": "M:gsm8k-test-0992",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.6237753000004886
+        },
+        {
+          "id": "M:gsm8k-test-0284",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.4820803000002343
+        },
+        {
+          "id": "C:T45-19",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09977450000042154
+        },
+        {
+          "id": "C:T45-32",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09875800000008894
+        },
+        {
+          "id": "M:gsm8k-test-0645",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8774305999995704
+        },
+        {
+          "id": "C:T45-35",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.0939710999991803
+        },
+        {
+          "id": "M:gsm8k-test-0422",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.0586507999996684
+        },
+        {
+          "id": "M:gsm8k-test-0147",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.3906401000003825
+        },
+        {
+          "id": "M:gsm8k-test-0274",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0566655000002356
+        },
+        {
+          "id": "C:T45-47",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09111010000015085
+        },
+        {
+          "id": "C:T45-02",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.055508699999336386
+        },
+        {
+          "id": "C:T45-31",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.12869450000107463
+        },
+        {
+          "id": "M:gsm8k-test-0500",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.1659236000014062
+        },
+        {
+          "id": "M:gsm8k-test-0434",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 2.2857036000004882
+        },
+        {
+          "id": "M:gsm8k-test-0402",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.7811842999999499
+        },
+        {
+          "id": "M:gsm8k-test-1275",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.004154500000368
+        },
+        {
+          "id": "M:gsm8k-test-0416",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.4953742999987298
+        },
+        {
+          "id": "C:T45-30",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.1052388999996765
+        },
+        {
+          "id": "M:gsm8k-test-1184",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.9968907000002218
+        },
+        {
+          "id": "M:gsm8k-test-0058",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.0867312000009406
+        },
+        {
+          "id": "M:gsm8k-test-1309",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.4571249000000535
+        },
+        {
+          "id": "M:gsm8k-test-0890",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.6624136999998882
+        },
+        {
+          "id": "M:gsm8k-test-0397",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.1430481999996118
+        },
+        {
+          "id": "M:gsm8k-test-0132",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.959867800000211
+        },
+        {
+          "id": "M:gsm8k-test-0441",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.1011768000007578
+        },
+        {
+          "id": "C:T45-09",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.05539359999966109
+        },
+        {
+          "id": "M:gsm8k-test-0970",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8735056000004988
+        },
+        {
+          "id": "M:gsm8k-test-0674",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "format_fail",
+          "warm_s": 1.348000800000591
+        },
+        {
+          "id": "M:gsm8k-test-1234",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0754409000001033
+        },
+        {
+          "id": "C:T45-06",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.09638839999934135
+        },
+        {
+          "id": "C:T45-25",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.0896162999997614
+        }
+      ]
+    },
+    "always_mid": {
+      "n": 60,
+      "correct": 59,
+      "accuracy": 0.9833333333333333,
+      "warm_service_s": 224.62060130000282,
+      "mean_warm_s": 3.7436766883333803,
+      "calls": 60,
+      "uses": {
+        "mid": 60
+      },
+      "switches": 0,
+      "switch_penalty_sensitivity": {
+        "0": 224.62060130000282,
+        "1": 224.62060130000282,
+        "3": 224.62060130000282,
+        "10": 224.62060130000282
+      },
+      "rows": [
+        {
+          "id": "M:gsm8k-test-0413",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 12.314235900001222
+        },
+        {
+          "id": "M:gsm8k-test-0792",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8585036999993463
+        },
+        {
+          "id": "M:gsm8k-test-0354",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.4298393999997643
+        },
+        {
+          "id": "M:gsm8k-test-1243",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.9303045000015118
+        },
+        {
+          "id": "C:T45-29",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8383768999992753
+        },
+        {
+          "id": "M:gsm8k-test-0367",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.899023700001635
+        },
+        {
+          "id": "C:T45-12",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.860847799998737
+        },
+        {
+          "id": "C:T45-11",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8481754000004003
+        },
+        {
+          "id": "C:T45-36",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.171786499999143
+        },
+        {
+          "id": "M:gsm8k-test-0799",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.2945116000009875
+        },
+        {
+          "id": "C:T45-10",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 8.705221199999869
+        },
+        {
+          "id": "C:T45-20",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.506099999998696
+        },
+        {
+          "id": "M:gsm8k-test-0032",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.7544529999995575
+        },
+        {
+          "id": "M:gsm8k-test-0996",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.9873231000001397
+        },
+        {
+          "id": "M:gsm8k-test-1189",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.1244585000004008
+        },
+        {
+          "id": "M:gsm8k-test-0859",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.697940500000186
+        },
+        {
+          "id": "C:T45-07",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5141604999989795
+        },
+        {
+          "id": "M:gsm8k-test-0977",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8601856999994197
+        },
+        {
+          "id": "M:gsm8k-test-0843",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.134508900000583
+        },
+        {
+          "id": "M:gsm8k-test-0764",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8707689999991999
+        },
+        {
+          "id": "M:gsm8k-test-0421",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.801402600000074
+        },
+        {
+          "id": "M:gsm8k-test-0453",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.861282799998662
+        },
+        {
+          "id": "M:gsm8k-test-1015",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1067375000002357
+        },
+        {
+          "id": "C:T45-18",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.208214899997984
+        },
+        {
+          "id": "C:T45-44",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.456303099999786
+        },
+        {
+          "id": "M:gsm8k-test-0491",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8049479000001156
+        },
+        {
+          "id": "C:T45-39",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.313104500000918
+        },
+        {
+          "id": "M:gsm8k-test-0701",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.178183799998806
+        },
+        {
+          "id": "M:gsm8k-test-0522",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.2197465999997803
+        },
+        {
+          "id": "M:gsm8k-test-0992",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.9592329999995854
+        },
+        {
+          "id": "M:gsm8k-test-0284",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.543832299999849
+        },
+        {
+          "id": "C:T45-19",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.481059599998844
+        },
+        {
+          "id": "C:T45-32",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.2688885000025039
+        },
+        {
+          "id": "M:gsm8k-test-0645",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1744097999999212
+        },
+        {
+          "id": "C:T45-35",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8201945000000705
+        },
+        {
+          "id": "M:gsm8k-test-0422",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.716570499998852
+        },
+        {
+          "id": "M:gsm8k-test-0147",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.736123200000293
+        },
+        {
+          "id": "M:gsm8k-test-0274",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.338163300000815
+        },
+        {
+          "id": "C:T45-47",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.960398900002474
+        },
+        {
+          "id": "C:T45-02",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.006943500000489
+        },
+        {
+          "id": "C:T45-31",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5275331000011647
+        },
+        {
+          "id": "M:gsm8k-test-0500",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.680376399999659
+        },
+        {
+          "id": "M:gsm8k-test-0434",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.944302299998526
+        },
+        {
+          "id": "M:gsm8k-test-0402",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.362452999999732
+        },
+        {
+          "id": "M:gsm8k-test-1275",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.180102199999965
+        },
+        {
+          "id": "M:gsm8k-test-0416",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.466645399999834
+        },
+        {
+          "id": "C:T45-30",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.783203800001502
+        },
+        {
+          "id": "M:gsm8k-test-1184",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.273202599999422
+        },
+        {
+          "id": "M:gsm8k-test-0058",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.2947512999999162
+        },
+        {
+          "id": "M:gsm8k-test-1309",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "wrong",
+          "warm_s": 3.128986099998656
+        },
+        {
+          "id": "M:gsm8k-test-0890",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.3988175000013143
+        },
+        {
+          "id": "M:gsm8k-test-0397",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.6126963000006072
+        },
+        {
+          "id": "M:gsm8k-test-0132",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1424822000008135
+        },
+        {
+          "id": "M:gsm8k-test-0441",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.148650400000406
+        },
+        {
+          "id": "C:T45-09",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.591067500001373
+        },
+        {
+          "id": "M:gsm8k-test-0970",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.705844199999774
+        },
+        {
+          "id": "M:gsm8k-test-0674",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.9590165999998135
+        },
+        {
+          "id": "M:gsm8k-test-1234",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.8625690000008035
+        },
+        {
+          "id": "C:T45-06",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 6.19022860000041
+        },
+        {
+          "id": "C:T45-25",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.811206200000015
+        }
+      ]
+    },
+    "always_largest_available": {
+      "n": 60,
+      "correct": 58,
+      "accuracy": 0.9666666666666667,
+      "warm_service_s": 204.01104680000572,
+      "mean_warm_s": 3.4001841133334287,
+      "calls": 60,
+      "uses": {
+        "large": 40,
+        "mid": 20
+      },
+      "switches": 23,
+      "switch_penalty_sensitivity": {
+        "0": 204.01104680000572,
+        "1": 227.01104680000572,
+        "3": 273.0110468000057,
+        "10": 434.0110468000057
+      },
+      "rows": [
+        {
+          "id": "M:gsm8k-test-0413",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.5679893999986234
+        },
+        {
+          "id": "M:gsm8k-test-0792",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.3951375000015105
+        },
+        {
+          "id": "M:gsm8k-test-0354",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.1308499000006123
+        },
+        {
+          "id": "M:gsm8k-test-1243",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.006710199999361
+        },
+        {
+          "id": "C:T45-29",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8383768999992753
+        },
+        {
+          "id": "M:gsm8k-test-0367",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.067775299999994
+        },
+        {
+          "id": "C:T45-12",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.860847799998737
+        },
+        {
+          "id": "C:T45-11",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8481754000004003
+        },
+        {
+          "id": "C:T45-36",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.171786499999143
+        },
+        {
+          "id": "M:gsm8k-test-0799",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 1.4076280999997834
+        },
+        {
+          "id": "C:T45-10",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 8.705221199999869
+        },
+        {
+          "id": "C:T45-20",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.506099999998696
+        },
+        {
+          "id": "M:gsm8k-test-0032",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.002071499999147
+        },
+        {
+          "id": "M:gsm8k-test-0996",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.20645709999917
+        },
+        {
+          "id": "M:gsm8k-test-1189",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 1.7839242999998532
+        },
+        {
+          "id": "M:gsm8k-test-0859",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.296604400000433
+        },
+        {
+          "id": "C:T45-07",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5141604999989795
+        },
+        {
+          "id": "M:gsm8k-test-0977",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.106006399999387
+        },
+        {
+          "id": "M:gsm8k-test-0843",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.731644100000267
+        },
+        {
+          "id": "M:gsm8k-test-0764",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.088592400001289
+        },
+        {
+          "id": "M:gsm8k-test-0421",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.5321741000007023
+        },
+        {
+          "id": "M:gsm8k-test-0453",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.558531499998935
+        },
+        {
+          "id": "M:gsm8k-test-1015",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 1.9944746999990457
+        },
+        {
+          "id": "C:T45-18",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.208214899997984
+        },
+        {
+          "id": "C:T45-44",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.456303099999786
+        },
+        {
+          "id": "M:gsm8k-test-0491",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 1.5496867000001657
+        },
+        {
+          "id": "C:T45-39",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.313104500000918
+        },
+        {
+          "id": "M:gsm8k-test-0701",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.6176867000012862
+        },
+        {
+          "id": "M:gsm8k-test-0522",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.0672761000005266
+        },
+        {
+          "id": "M:gsm8k-test-0992",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.376296700000239
+        },
+        {
+          "id": "M:gsm8k-test-0284",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 5.516298900000038
+        },
+        {
+          "id": "C:T45-19",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.481059599998844
+        },
+        {
+          "id": "C:T45-32",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.2688885000025039
+        },
+        {
+          "id": "M:gsm8k-test-0645",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.1043104999989737
+        },
+        {
+          "id": "C:T45-35",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8201945000000705
+        },
+        {
+          "id": "M:gsm8k-test-0422",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.123768999999811
+        },
+        {
+          "id": "M:gsm8k-test-0147",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 6.784350199999608
+        },
+        {
+          "id": "M:gsm8k-test-0274",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.0340314000004582
+        },
+        {
+          "id": "C:T45-47",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.960398900002474
+        },
+        {
+          "id": "C:T45-02",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.006943500000489
+        },
+        {
+          "id": "C:T45-31",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5275331000011647
+        },
+        {
+          "id": "M:gsm8k-test-0500",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.358377800001108
+        },
+        {
+          "id": "M:gsm8k-test-0434",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 4.767638499999521
+        },
+        {
+          "id": "M:gsm8k-test-0402",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.4885423999985505
+        },
+        {
+          "id": "M:gsm8k-test-1275",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.0841417999999976
+        },
+        {
+          "id": "M:gsm8k-test-0416",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.3266397999996116
+        },
+        {
+          "id": "C:T45-30",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.783203800001502
+        },
+        {
+          "id": "M:gsm8k-test-1184",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 1.5492202999994333
+        },
+        {
+          "id": "M:gsm8k-test-0058",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.7105308000009245
+        },
+        {
+          "id": "M:gsm8k-test-1309",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "wrong",
+          "warm_s": 1.8855926000014733
+        },
+        {
+          "id": "M:gsm8k-test-0890",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.6727749000001495
+        },
+        {
+          "id": "M:gsm8k-test-0397",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 3.455045299999256
+        },
+        {
+          "id": "M:gsm8k-test-0132",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.4050790000001143
+        },
+        {
+          "id": "M:gsm8k-test-0441",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.0967886000016733
+        },
+        {
+          "id": "C:T45-09",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.591067500001373
+        },
+        {
+          "id": "M:gsm8k-test-0970",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.440741300000809
+        },
+        {
+          "id": "M:gsm8k-test-0674",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "blank",
+          "warm_s": 2.5974810000006983
+        },
+        {
+          "id": "M:gsm8k-test-1234",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.2591606000005413
+        },
+        {
+          "id": "C:T45-06",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 6.19022860000041
+        },
+        {
+          "id": "C:T45-25",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.811206200000015
+        }
+      ]
+    },
+    "syntax_cascade": {
+      "n": 60,
+      "correct": 42,
+      "accuracy": 0.7,
+      "warm_service_s": 83.97120750000613,
+      "mean_warm_s": 1.3995201250001021,
+      "calls": 70,
+      "uses": {
+        "small": 60,
+        "mid": 10
+      },
+      "switches": 20,
+      "switch_penalty_sensitivity": {
+        "0": 83.97120750000613,
+        "1": 103.97120750000613,
+        "3": 143.97120750000613,
+        "10": 283.97120750000613
+      },
+      "rows": [
+        {
+          "id": "M:gsm8k-test-0413",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.7611594999998488
+        },
+        {
+          "id": "M:gsm8k-test-0792",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.893834499998775
+        },
+        {
+          "id": "M:gsm8k-test-0354",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.7698849000007613
+        },
+        {
+          "id": "M:gsm8k-test-1243",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.3067656000002899
+        },
+        {
+          "id": "C:T45-29",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.08681279999836988
+        },
+        {
+          "id": "M:gsm8k-test-0367",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.213315999999395
+        },
+        {
+          "id": "C:T45-12",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.09810440000001108
+        },
+        {
+          "id": "C:T45-11",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.08762449999994715
+        },
+        {
+          "id": "C:T45-36",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.17684970000118483
+        },
+        {
+          "id": "M:gsm8k-test-0799",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.907265700001517
+        },
+        {
+          "id": "C:T45-10",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.058262100001229555
+        },
+        {
+          "id": "C:T45-20",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.2034868999999162
+        },
+        {
+          "id": "M:gsm8k-test-0032",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.881549100000484
+        },
+        {
+          "id": "M:gsm8k-test-0996",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.574840299999778
+        },
+        {
+          "id": "M:gsm8k-test-1189",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8453513999993447
+        },
+        {
+          "id": "M:gsm8k-test-0859",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0031471999991481
+        },
+        {
+          "id": "C:T45-07",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.23820750000049884
+        },
+        {
+          "id": "M:gsm8k-test-0977",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.7547084000016184
+        },
+        {
+          "id": "M:gsm8k-test-0843",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.5542101999999431
+        },
+        {
+          "id": "M:gsm8k-test-0764",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0391280000003462
+        },
+        {
+          "id": "M:gsm8k-test-0421",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.69523560000016
+        },
+        {
+          "id": "M:gsm8k-test-0453",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.511756300000343
+        },
+        {
+          "id": "M:gsm8k-test-1015",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.3600275000007969
+        },
+        {
+          "id": "C:T45-18",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.13384490000134974
+        },
+        {
+          "id": "C:T45-44",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.10977420000017446
+        },
+        {
+          "id": "M:gsm8k-test-0491",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8779131999999663
+        },
+        {
+          "id": "C:T45-39",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.08346390000042447
+        },
+        {
+          "id": "M:gsm8k-test-0701",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.681995700000698
+        },
+        {
+          "id": "M:gsm8k-test-0522",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.2557842000005621
+        },
+        {
+          "id": "M:gsm8k-test-0992",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.583008300000074
+        },
+        {
+          "id": "M:gsm8k-test-0284",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.4820803000002343
+        },
+        {
+          "id": "C:T45-19",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09977450000042154
+        },
+        {
+          "id": "C:T45-32",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09875800000008894
+        },
+        {
+          "id": "M:gsm8k-test-0645",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8774305999995704
+        },
+        {
+          "id": "C:T45-35",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.0939710999991803
+        },
+        {
+          "id": "M:gsm8k-test-0422",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.0586507999996684
+        },
+        {
+          "id": "M:gsm8k-test-0147",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 1.3906401000003825
+        },
+        {
+          "id": "M:gsm8k-test-0274",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0566655000002356
+        },
+        {
+          "id": "C:T45-47",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.09111010000015085
+        },
+        {
+          "id": "C:T45-02",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.055508699999336386
+        },
+        {
+          "id": "C:T45-31",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.12869450000107463
+        },
+        {
+          "id": "M:gsm8k-test-0500",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 6.846300000001065
+        },
+        {
+          "id": "M:gsm8k-test-0434",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 6.230005899999014
+        },
+        {
+          "id": "M:gsm8k-test-0402",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.7811842999999499
+        },
+        {
+          "id": "M:gsm8k-test-1275",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.004154500000368
+        },
+        {
+          "id": "M:gsm8k-test-0416",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.4953742999987298
+        },
+        {
+          "id": "C:T45-30",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.1052388999996765
+        },
+        {
+          "id": "M:gsm8k-test-1184",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.9968907000002218
+        },
+        {
+          "id": "M:gsm8k-test-0058",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.381482500000857
+        },
+        {
+          "id": "M:gsm8k-test-1309",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "wrong",
+          "warm_s": 4.586110999998709
+        },
+        {
+          "id": "M:gsm8k-test-0890",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.6624136999998882
+        },
+        {
+          "id": "M:gsm8k-test-0397",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.1430481999996118
+        },
+        {
+          "id": "M:gsm8k-test-0132",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.959867800000211
+        },
+        {
+          "id": "M:gsm8k-test-0441",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.1011768000007578
+        },
+        {
+          "id": "C:T45-09",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.05539359999966109
+        },
+        {
+          "id": "M:gsm8k-test-0970",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 0.8735056000004988
+        },
+        {
+          "id": "M:gsm8k-test-0674",
+          "task": "math",
+          "routes": [
+            "small",
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.3070174000004045
+        },
+        {
+          "id": "M:gsm8k-test-1234",
+          "task": "math",
+          "routes": [
+            "small"
+          ],
+          "status": "correct",
+          "warm_s": 1.0754409000001033
+        },
+        {
+          "id": "C:T45-06",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.09638839999934135
+        },
+        {
+          "id": "C:T45-25",
+          "task": "code",
+          "routes": [
+            "small"
+          ],
+          "status": "wrong",
+          "warm_s": 0.0896162999997614
+        }
+      ]
+    },
+    "frozen_router": {
+      "n": 60,
+      "correct": 59,
+      "accuracy": 0.9833333333333333,
+      "warm_service_s": 222.7663351000083,
+      "mean_warm_s": 3.712772251666805,
+      "calls": 60,
+      "uses": {
+        "mid": 54,
+        "large": 6
+      },
+      "switches": 10,
+      "switch_penalty_sensitivity": {
+        "0": 222.7663351000083,
+        "1": 232.7663351000083,
+        "3": 252.7663351000083,
+        "10": 322.7663351000083
+      },
+      "rows": [
+        {
+          "id": "M:gsm8k-test-0413",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 12.314235900001222
+        },
+        {
+          "id": "M:gsm8k-test-0792",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8585036999993463
+        },
+        {
+          "id": "M:gsm8k-test-0354",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.1308499000006123
+        },
+        {
+          "id": "M:gsm8k-test-1243",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.9303045000015118
+        },
+        {
+          "id": "C:T45-29",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8383768999992753
+        },
+        {
+          "id": "M:gsm8k-test-0367",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.899023700001635
+        },
+        {
+          "id": "C:T45-12",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.860847799998737
+        },
+        {
+          "id": "C:T45-11",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.8481754000004003
+        },
+        {
+          "id": "C:T45-36",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.171786499999143
+        },
+        {
+          "id": "M:gsm8k-test-0799",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.2945116000009875
+        },
+        {
+          "id": "C:T45-10",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 8.705221199999869
+        },
+        {
+          "id": "C:T45-20",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.506099999998696
+        },
+        {
+          "id": "M:gsm8k-test-0032",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.7544529999995575
+        },
+        {
+          "id": "M:gsm8k-test-0996",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.9873231000001397
+        },
+        {
+          "id": "M:gsm8k-test-1189",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.1244585000004008
+        },
+        {
+          "id": "M:gsm8k-test-0859",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.697940500000186
+        },
+        {
+          "id": "C:T45-07",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5141604999989795
+        },
+        {
+          "id": "M:gsm8k-test-0977",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8601856999994197
+        },
+        {
+          "id": "M:gsm8k-test-0843",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.134508900000583
+        },
+        {
+          "id": "M:gsm8k-test-0764",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.088592400001289
+        },
+        {
+          "id": "M:gsm8k-test-0421",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.801402600000074
+        },
+        {
+          "id": "M:gsm8k-test-0453",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.861282799998662
+        },
+        {
+          "id": "M:gsm8k-test-1015",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1067375000002357
+        },
+        {
+          "id": "C:T45-18",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.208214899997984
+        },
+        {
+          "id": "C:T45-44",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.456303099999786
+        },
+        {
+          "id": "M:gsm8k-test-0491",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8049479000001156
+        },
+        {
+          "id": "C:T45-39",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.313104500000918
+        },
+        {
+          "id": "M:gsm8k-test-0701",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.178183799998806
+        },
+        {
+          "id": "M:gsm8k-test-0522",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.2197465999997803
+        },
+        {
+          "id": "M:gsm8k-test-0992",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.9592329999995854
+        },
+        {
+          "id": "M:gsm8k-test-0284",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.543832299999849
+        },
+        {
+          "id": "C:T45-19",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.481059599998844
+        },
+        {
+          "id": "C:T45-32",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.2688885000025039
+        },
+        {
+          "id": "M:gsm8k-test-0645",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1744097999999212
+        },
+        {
+          "id": "C:T45-35",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.8201945000000705
+        },
+        {
+          "id": "M:gsm8k-test-0422",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.123768999999811
+        },
+        {
+          "id": "M:gsm8k-test-0147",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 6.784350199999608
+        },
+        {
+          "id": "M:gsm8k-test-0274",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.338163300000815
+        },
+        {
+          "id": "C:T45-47",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.960398900002474
+        },
+        {
+          "id": "C:T45-02",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.006943500000489
+        },
+        {
+          "id": "C:T45-31",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.5275331000011647
+        },
+        {
+          "id": "M:gsm8k-test-0500",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.680376399999659
+        },
+        {
+          "id": "M:gsm8k-test-0434",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 4.767638499999521
+        },
+        {
+          "id": "M:gsm8k-test-0402",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.362452999999732
+        },
+        {
+          "id": "M:gsm8k-test-1275",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.180102199999965
+        },
+        {
+          "id": "M:gsm8k-test-0416",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 5.466645399999834
+        },
+        {
+          "id": "C:T45-30",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.783203800001502
+        },
+        {
+          "id": "M:gsm8k-test-1184",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.273202599999422
+        },
+        {
+          "id": "M:gsm8k-test-0058",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.2947512999999162
+        },
+        {
+          "id": "M:gsm8k-test-1309",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "wrong",
+          "warm_s": 3.128986099998656
+        },
+        {
+          "id": "M:gsm8k-test-0890",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.3988175000013143
+        },
+        {
+          "id": "M:gsm8k-test-0397",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.6126963000006072
+        },
+        {
+          "id": "M:gsm8k-test-0132",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.1424822000008135
+        },
+        {
+          "id": "M:gsm8k-test-0441",
+          "task": "math",
+          "routes": [
+            "large"
+          ],
+          "status": "correct",
+          "warm_s": 2.0967886000016733
+        },
+        {
+          "id": "C:T45-09",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 9.591067500001373
+        },
+        {
+          "id": "M:gsm8k-test-0970",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 1.705844199999774
+        },
+        {
+          "id": "M:gsm8k-test-0674",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 2.9590165999998135
+        },
+        {
+          "id": "M:gsm8k-test-1234",
+          "task": "math",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 4.8625690000008035
+        },
+        {
+          "id": "C:T45-06",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 6.19022860000041
+        },
+        {
+          "id": "C:T45-25",
+          "task": "code",
+          "routes": [
+            "mid"
+          ],
+          "status": "correct",
+          "warm_s": 3.811206200000015
+        }
+      ]
+    }
+  },
+  "per_task": {
+    "math": {
+      "always_small": {
+        "n": 40,
+        "correct": 26,
+        "accuracy": 0.65,
+        "warm_service_s": 48.78353760000937,
+        "mean_warm_s": 1.2195884400002341,
+        "calls": 40,
+        "uses": {
+          "small": 40
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 48.78353760000937,
+          "1": 48.78353760000937,
+          "3": 48.78353760000937,
+          "10": 48.78353760000937
+        }
+      },
+      "always_mid": {
+        "n": 40,
+        "correct": 39,
+        "accuracy": 0.975,
+        "warm_service_s": 127.75758630000018,
+        "mean_warm_s": 3.1939396575000045,
+        "calls": 40,
+        "uses": {
+          "mid": 40
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 127.75758630000018,
+          "1": 127.75758630000018,
+          "3": 127.75758630000018,
+          "10": 127.75758630000018
+        }
+      },
+      "always_largest_available": {
+        "n": 40,
+        "correct": 38,
+        "accuracy": 0.95,
+        "warm_service_s": 107.14803180000308,
+        "mean_warm_s": 2.678700795000077,
+        "calls": 40,
+        "uses": {
+          "large": 40
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 107.14803180000308,
+          "1": 107.14803180000308,
+          "3": 107.14803180000308,
+          "10": 107.14803180000308
+        }
+      },
+      "syntax_cascade": {
+        "n": 40,
+        "correct": 35,
+        "accuracy": 0.875,
+        "warm_service_s": 81.78032250000433,
+        "mean_warm_s": 2.044508062500108,
+        "calls": 50,
+        "uses": {
+          "small": 40,
+          "mid": 10
+        },
+        "switches": 20,
+        "switch_penalty_sensitivity": {
+          "0": 81.78032250000433,
+          "1": 101.78032250000433,
+          "3": 141.78032250000433,
+          "10": 281.78032250000433
+        }
+      },
+      "frozen_router": {
+        "n": 40,
+        "correct": 39,
+        "accuracy": 0.975,
+        "warm_service_s": 125.90332010000566,
+        "mean_warm_s": 3.1475830025001414,
+        "calls": 40,
+        "uses": {
+          "mid": 34,
+          "large": 6
+        },
+        "switches": 10,
+        "switch_penalty_sensitivity": {
+          "0": 125.90332010000566,
+          "1": 135.90332010000566,
+          "3": 155.90332010000566,
+          "10": 225.90332010000566
+        }
+      }
+    },
+    "code": {
+      "always_small": {
+        "n": 20,
+        "correct": 7,
+        "accuracy": 0.35,
+        "warm_service_s": 2.190885000001799,
+        "mean_warm_s": 0.10954425000008997,
+        "calls": 20,
+        "uses": {
+          "small": 20
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 2.190885000001799,
+          "1": 2.190885000001799,
+          "3": 2.190885000001799,
+          "10": 2.190885000001799
+        }
+      },
+      "always_mid": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "warm_service_s": 96.86301500000263,
+        "mean_warm_s": 4.843150750000132,
+        "calls": 20,
+        "uses": {
+          "mid": 20
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 96.86301500000263,
+          "1": 96.86301500000263,
+          "3": 96.86301500000263,
+          "10": 96.86301500000263
+        }
+      },
+      "always_largest_available": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "warm_service_s": 96.86301500000263,
+        "mean_warm_s": 4.843150750000132,
+        "calls": 20,
+        "uses": {
+          "mid": 20
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 96.86301500000263,
+          "1": 96.86301500000263,
+          "3": 96.86301500000263,
+          "10": 96.86301500000263
+        }
+      },
+      "syntax_cascade": {
+        "n": 20,
+        "correct": 7,
+        "accuracy": 0.35,
+        "warm_service_s": 2.190885000001799,
+        "mean_warm_s": 0.10954425000008997,
+        "calls": 20,
+        "uses": {
+          "small": 20
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 2.190885000001799,
+          "1": 2.190885000001799,
+          "3": 2.190885000001799,
+          "10": 2.190885000001799
+        }
+      },
+      "frozen_router": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "warm_service_s": 96.86301500000263,
+        "mean_warm_s": 4.843150750000132,
+        "calls": 20,
+        "uses": {
+          "mid": 20
+        },
+        "switches": 0,
+        "switch_penalty_sensitivity": {
+          "0": 96.86301500000263,
+          "1": 96.86301500000263,
+          "3": 96.86301500000263,
+          "10": 96.86301500000263
+        }
+      }
+    }
+  }
+}
